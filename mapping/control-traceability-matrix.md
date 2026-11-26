@@ -1,7 +1,7 @@
 # Control Traceability Matrix (CTM)
 ## FinNexus Solutions - PolicyForge Suite
 
-**Version:** X.X
+**Version:** 2.1
 
 > **Use limitation:** This matrix records a portfolio mapping-quality exercise. “Confirmed,” “Corrected,” and “Review Required” describe the mapping review status only; they do not evidence control design, implementation, operating effectiveness, legal applicability, or compliance. Confirm framework currency and effective dates with the control owner and Legal/Compliance before use.
 
@@ -46,13 +46,13 @@
 | Control ID | Policy / Control | Objective | ISO/IEC 27001:2022 | NIST CSF 2.0 | PCI DSS v4.0.1 | DPDP Act / Rules | GDPR | Evidence / Rationale | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | AU-01 | acceptable-use | Business use primary; incidental personal use permissible within four stated conditions | A.5.10 | GV.PO-02 | Req 12.3.2 | - | - | - | Confirmed |
-| AU-02 | acceptable-use | Prohibits unauthorized data access/exfiltration, circumventing controls, unauthorized software, shadow IT, credential sharing, malicious code | A.5.10, A.8.1 | PR.AT-01, PR.DS-05 | Req 12.3 | Sec 8(5) | Art 5, 32 | Broad behavioural control | Confirmed |
+| AU-02 | acceptable-use | Prohibits unauthorized data access/exfiltration, circumventing controls, unauthorized software, shadow IT, credential sharing, malicious code | A.5.10, A.8.1 | PR.AT-01, PR.DS-02 | Req 12.3 | Sec 8(5) | Art 5, 32 | Broad behavioural control | Confirmed |
 | AU-03 | acceptable-use | Prohibits illegal content, financial fraud, personal commercial activity, harassment, identity misrepresentation | A.5.10, A.6.2 | GV.PO-02 | Req 12.1 | - | - | Covers RBI/legal conduct obligations | Confirmed |
 | AU-04 | acceptable-use | Internet browsing: no malicious sites, no untrusted downloads, approved browsers, VPN mandatory for remote, no unencrypted public Wi-Fi for production | A.8.1, A.8.23 | PR.PS-01 | Req 12.3 | - | - | - | Confirmed |
 | AU-05 | acceptable-use | Email/collaboration: use corporate accounts, report phishing, no PII/PAD forwarding, no secrets in Slack DMs | A.5.10, A.8.23 | PR.AT-01 | Req 12.6 | Sec 8(5) | Art 32 | - | Confirmed |
 | AU-06 | acceptable-use | Endpoint use: physical security, 5-min screen lock, 1-hr lost device reporting, no non-employee use, BYOD MDM enrolment | A.6.2, A.8.1 | PR.PS-01 | Req 12.3 | - | - | Cross-ref: AS-04 (endpoint hardening) | Confirmed |
-| AU-07 | acceptable-use | GenAI restrictions: no PII/PAD/source code in public AI tools; approved AI register; AI-generated code must pass security review | A.5.10, A.8.1 | GV.PO-02, PR.DS-05 | Req 12.3 | Sec 6, 8 | Art 5(1)(b), 25 | FinNexus-specific fintech control; privacy-by-design angle | Confirmed |
-| AU-08 | acceptable-use | Cloud storage: use only sanctioned buckets, encrypted external transfers, no public buckets, bulk exports logged | A.5.10, A.5.12 | PR.DS-01, PR.DS-05 | Req 9.4 | Sec 8(5) | Art 5(1)(f), 32 | Cross-ref: DC-03 (Restricted data storage) | Confirmed |
+| AU-07 | acceptable-use | GenAI restrictions: no PII/PAD/source code in public AI tools; approved AI register; AI-generated code must pass security review | A.5.10, A.8.1 | GV.PO-02, PR.DS-02 | Req 12.3 | Sec 6, 8 | Art 5(1)(b), 25 | FinNexus-specific fintech control; privacy-by-design angle | Confirmed |
+| AU-08 | acceptable-use | Cloud storage: use only sanctioned buckets, encrypted external transfers, no public buckets, bulk exports logged | A.5.10, A.5.12 | PR.DS-01, PR.DS-02 | Req 9.4 | Sec 8(5) | Art 5(1)(f), 32 | Cross-ref: DC-03 (Restricted data storage) | Confirmed |
 | AU-09 | acceptable-use | System monitoring disclosed; no employee expectation of privacy; monitoring governed by Employee Privacy Notice | A.8.16, A.5.10 | DE.CM-03 | Req 10.1 | Sec 6 (Consent) | Art 5, 6(1)(f) | DPDP Act consent transparency obligation | Confirmed |
 | AU-10 | acceptable-use | Obligation to report violations; non-retaliation policy; suspected breaches escalated to Legal/Compliance | A.6.4, A.5.24 | RS.CO-02 | Req 12.1 | Sec 8(6) | Art 33 | - | Confirmed |
 
@@ -65,11 +65,11 @@
 | DC-01 | data-classification-handling | All data must be classified at creation; ambiguous data defaults to Confidential; Public classification requires CISO approval | A.5.12 | ID.AM-05 | Req 9.4.2 | Sec 8(5) | Art 5(1)(f) | Foundational control for DC policy | Confirmed |
 | DC-02 | data-classification-handling | Restricted/Confidential data must carry classification labels in docs, email subjects, DB fields, and physical documents | A.5.13 | PR.DS-01 | Req 9.4.2 | - | - | - | Confirmed |
 | DC-03 | data-classification-handling | Restricted data: encrypted-at-rest storage, TLS 1.2+ in transit, least-privilege access, DPA before sharing, pseudonymize before vendor sharing | A.5.14, A.8.10, A.8.24 | PR.DS-01, PR.DS-02 | Req 3.1–3.7, 4.1–4.2 | Sec 4, 6, 8 | Art 9, 25, 32 | Highest-control tier; CDE sub-scope to PCI DSS | Confirmed |
-| DC-04 | data-classification-handling | Confidential data: managed systems only, TLS or encrypted email, DPA/NDA for third-party sharing | A.5.14, A.8.10 | PR.DS-01, PR.DS-05 | Req 9.4 | - | Art 5, 32 | - | Confirmed |
-| DC-05 | data-classification-handling | Internal data: FinNexus personnel only; no external sharing without reclassification or NDA | A.5.14 | PR.DS-05 | - | - | - | - | Confirmed |
+| DC-04 | data-classification-handling | Confidential data: managed systems only, TLS or encrypted email, DPA/NDA for third-party sharing | A.5.14, A.8.10 | PR.DS-01, PR.DS-02 | Req 9.4 | - | Art 5, 32 | - | Confirmed |
+| DC-05 | data-classification-handling | Internal data: FinNexus personnel only; no external sharing without reclassification or NDA | A.5.14 | PR.DS-02 | - | - | - | - | Confirmed |
 | DC-06 | data-classification-handling | Public data: free distribution only after formal approval through DC-01; Marketing/Legal control external publishing | A.5.12 | ID.AM-05 | - | - | - | - | Confirmed |
 | DC-07 | data-classification-handling | Data minimization: collect only what's required; PIA for new personal data fields; retention schedule mandatory | A.5.9, A.8.10 | PR.DS-01 | Req 3.2 | Sec 4, 8(7) | Art 5(1)(c), 5(1)(e) | DPDP Act purpose limitation; GDPR data minimization | Confirmed |
-| DC-08 | data-classification-handling | Secure disposal: crypto-shredding or NIST SP 800-88 Rev. 2 sanitization for digital; cross-cut shred + CoD for physical; hardware cleared before reuse | A.8.10 | PR.DS-03 | Req 3.2, 9.4.6 | Sec 8(7) | Art 5(1)(e), 17 | - | Corrected |
+| DC-08 | data-classification-handling | Secure disposal: crypto-shredding or NIST SP 800-88 Rev. 2 sanitization for digital; cross-cut shred + CoD for physical; hardware cleared before reuse | A.8.10 | ID.AM-08 | Req 3.2, 9.4.6 | Sec 8(7) | Art 5(1)(e), 17 | - | Corrected |
 | DC-09 | data-classification-handling | Production Restricted data prohibited in dev/test without CISO+Compliance approval, anonymization, and exception log entry | A.8.31 | PR.DS-01 | Req 3.3.2 | Sec 6, 8 | Art 25, 32 | Exception references [Exception Log](#exception-log) | Confirmed |
 | DC-10 | data-classification-handling | Cross-border transfers: DPDP Act permissible country list or contractual mechanism; GDPR Chapter V SCCs required | A.5.14 | GV.SC-07 | - | Sec 16 | Art 44–49 | Dual-jurisdiction transfer control | Confirmed |
 | DC-11 | data-classification-handling | Special category data (Aadhaar, PAN, biometrics, GDPR Art 9 data): field-level encryption, audit logging, DPO approval for collection | A.5.12, A.8.24 | PR.DS-01 | - | Sec 8 | Art 9, 35 | KYC/AML fintech relevance | Confirmed |
@@ -87,8 +87,8 @@
 | IR-05 | incident-response | Eradication and recovery: root cause eliminated, CISO approves recovery plan, 14-day enhanced monitoring post-recovery | A.5.27 | RS.MA-04 | Req 12.10.1 | - | - | - | Confirmed |
 | IR-06 | incident-response | Regulatory breach notification: DPBI within 72 hrs; GDPR supervisory authority within 72 hrs; IT provides technical details within 24 hrs | A.5.24 | RS.CO-02 | - | Sec 8(6) | Art 33, 34 | - | Corrected |
 | IR-07 | incident-response | External communications: only authorized spokespersons; all statements reviewed by Legal; no staff social media disclosure | A.5.24 | RS.CO-02 | - | - | - | - | Confirmed |
-| IR-08 | incident-response | Post-Incident Review within 5 business days of SEV-1/2 closure; root cause, timeline, lessons learned, distributed to CISO/Engineering/Legal | A.5.27 | RS.IM-01 | Req 12.10.6 | - | - | - | Confirmed |
-| IR-09 | incident-response | Annual tabletop exercise; involves IT Security, Engineering, Legal, HR; lessons incorporated within 30 days | A.5.25 | RS.CO-01 | Req 12.10.2 | - | - | - | Confirmed |
+| IR-08 | incident-response | Post-Incident Review within 5 business days of SEV-1/2 closure; root cause, timeline, lessons learned, distributed to CISO/Engineering/Legal | A.5.27 | ID.IM-04 | Req 12.10.6 | - | - | - | Confirmed |
+| IR-09 | incident-response | Annual tabletop exercise; involves IT Security, Engineering, Legal, HR; lessons incorporated within 30 days | A.5.25 | ID.IM-04 | Req 12.10.2 | - | - | - | Confirmed |
 | IR-10 | incident-response | Third-party incident coordination: vendor DPAs must mandate 24-hr notification to FinNexus of breach affecting FinNexus data | A.5.24, A.5.26 | GV.SC-08 | - | - | Art 33 | Cross-ref: VR-07 (vendor incident notification) | Confirmed |
 
 ---
@@ -136,11 +136,11 @@
 | AS-02 | asset-management | Named owner for every asset; orphaned assets quarantined/decommissioned within 72 hrs | A.5.9 | ID.AM-03 | Req 2.4 | - | - | - | Confirmed |
 | AS-03 | asset-management | Assets used for authorized business purposes only; no unauthorized software/EDR bypass; BYOD requires MDM enrolment for Restricted/Confidential access | A.5.10 | PR.AT-01 | - | Sec 8 | - | Cross-ref: AU-02(c) (unauthorized software) | Confirmed |
 | AS-04 | asset-management | Endpoints: MDM pre-deployment; BitLocker/FileVault; host firewall; EDR; 15-min auto-lock | A.8.1, A.8.9 | PR.AA-03 | Req 8.2 | - | - | Cross-ref: AU-06 (5-min lock in AU policy) - reconcile timeout | Confirmed |
-| AS-05 | asset-management | Cloud assets provisioned via approved IaC only; no manual prod deployments; IaC static security analysis in CI/CD | A.8.8 | PR.IP-01 | Req 2.2 | - | - | - | Confirmed |
+| AS-05 | asset-management | Cloud assets provisioned via approved IaC only; no manual prod deployments; IaC static security analysis in CI/CD | A.8.8 | PR.PS-01 | Req 2.2 | - | - | - | Confirmed |
 | AS-06 | asset-management | Software from approved portal or documented IT ticket; semi-annual review of endpoint fleet for shadow IT | A.8.19 | ID.AM-02 | Req 2.4 | - | - | - | Confirmed |
 | AS-07 | asset-management | Physical security: devices secured when unattended; MDM tracks location; 30-day no-check-in triggers auto-wipe | A.7.10 | PR.DS-01 | Req 9.3 | - | - | - | Confirmed |
-| AS-08 | asset-management | Asset return by end of final day; for-cause: 1-hr retrieval; ITSM logged within 24 hrs of return | A.5.11 | PR.IP-03 | - | - | Art 32 | Cross-ref: AM-08 (access revocation) | Confirmed |
-| AS-09 | asset-management | Secure decommissioning per DC-08: crypto wipe or physical destruction; cloud teardown via IaC with storage deletion and IAM revocation; CoD retained | A.8.10 | PR.DS-03 | Req 9.4.6 | Sec 8(7) | - | - | Confirmed |
+| AS-08 | asset-management | Asset return by end of final day; for-cause: 1-hr retrieval; ITSM logged within 24 hrs of return | A.5.11 | ID.AM-08 | - | - | Art 32 | Cross-ref: AM-08 (access revocation) | Confirmed |
+| AS-09 | asset-management | Secure decommissioning per DC-08: crypto wipe or physical destruction; cloud teardown via IaC with storage deletion and IAM revocation; CoD retained | A.8.10 | ID.AM-08 | Req 9.4.6 | Sec 8(7) | - | - | Confirmed |
 | AS-10 | asset-management | Lost/stolen: report within 12 hrs; MDM remote wipe + VPN certificate revocation; Legal notified if Restricted data involved | A.5.24 | RS.CO-02 | - | Sec 8(6) | Art 33 | Cross-ref: IR-01 (incident reporting) | Confirmed |
 
 ---
@@ -167,15 +167,15 @@
 
 | Policy | Controls Mapped | With PCI DSS Ref | With DPDP Act / Rules Ref | With GDPR Ref | "Review" Flags |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| AM - Access Management | 10 | 10 | 4 | 5 | 0 |
-| AU - Acceptable Use | 10 | 7 | 5 | 5 | 0 |
-| DC - Data Classification | 11 | 8 | 7 | 9 | 0 |
-| IR - Incident Response | 10 | 6 | 2 | 4 | 0 |
-| VR - Vendor/Third-Party Risk | 10 | 6 | 2 | 5 | 0 |
+| AM - Access Management | 10 | 10 | 4 | 7 | 0 |
+| AU - Acceptable Use | 10 | 10 | 6 | 6 | 0 |
+| DC - Data Classification | 11 | 7 | 7 | 8 | 0 |
+| IR - Incident Response | 10 | 7 | 1 | 2 | 0 |
+| VR - Vendor/Third-Party Risk | 10 | 8 | 3 | 5 | 0 |
 | PA - Password & Authentication | 11 | 11 | 0 | 0 | 1 |
-| AS - Asset Management | 10 | 5 | 3 | 2 | 0 |
-| BC - Business Continuity | 11 | 4 | 3 | 3 | 0 |
-| **TOTAL** | **83** | **57** | **26** | **33** | **1** |
+| AS - Asset Management | 10 | 7 | 3 | 2 | 0 |
+| BC - Business Continuity | 11 | 3 | 2 | 3 | 0 |
+| **TOTAL** | **83** | **63** | **26** | **33** | **1** |
 
 ---
 

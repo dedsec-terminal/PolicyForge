@@ -58,7 +58,7 @@ The following activities are strictly prohibited on all FinNexus Solutions techn
 - **e. Credential sharing:** Sharing login credentials, passwords, one-time passcodes, or MFA devices with any other individual, including colleagues.
 - **f. Malicious code:** Introducing, distributing, or executing malware, ransomware, spyware, cryptocurrency mining software, or any program designed to damage, disrupt, or compromise FinNexus Solutions systems.
 
-> **Framework Mapping:** ISO 27001:2022 A.5.10, A.8.1; NIST CSF PR.AT-01, PR.DS-05; PCI DSS v4.0.1 Req 12.3; DPDP Act 2023 Sec 8(5); GDPR Art 5, 32
+> **Framework Mapping:** ISO 27001:2022 A.5.10, A.8.1; NIST CSF 2.0 PR.AT-01, PR.DS-02; PCI DSS v4.0.1 Req 12.3; DPDP Act 2023 Sec 8(5); GDPR Art 5, 32
 
 ---
 
@@ -129,7 +129,7 @@ Given FinNexus Solutions' high-risk data environment - spanning customer PII, pa
 - Engineering personnel using AI-assisted coding tools MUST ensure no secrets, API keys, or production credentials are present in any code submitted to an AI tool. AI-generated code that will be merged into production repositories MUST undergo standard security review as required by the Secure SDLC Policy.
 - FinNexus Solutions will maintain an approved AI tools register, reviewed annually by the CISO and Legal/Compliance team.
 
-> **Framework Mapping:** ISO 27001:2022 A.5.10, A.8.1; NIST CSF GV.PO-02, PR.DS-05; PCI DSS v4.0.1 Req 12.3; DPDP Act 2023 Sec 6, 8; GDPR Art 5(1)(b), 25
+> **Framework Mapping:** ISO 27001:2022 A.5.10, A.8.1; NIST CSF 2.0 GV.PO-02, PR.DS-02; PCI DSS v4.0.1 Req 12.3; DPDP Act 2023 Sec 6, 8; GDPR Art 5(1)(b), 25
 
 ---
 
@@ -142,7 +142,7 @@ FinNexus Solutions operates on public cloud infrastructure (AWS/Azure/GCP), and 
 - MUST NOT make cloud storage buckets, object stores, or repositories containing FinNexus Solutions data publicly accessible - even temporarily - without explicit written sign-off from the IT Security Lead and CISO.
 - Ensure that any bulk data export from FinNexus Solutions production systems is logged and subject to the Data Classification Policy requirements for the sensitivity of the data being moved.
 
-> **Framework Mapping:** ISO 27001:2022 A.5.10, A.5.12; NIST CSF PR.DS-01, PR.DS-05; PCI DSS v4.0.1 Req 9.4; DPDP Act 2023 Sec 8(5); GDPR Art 5(1)(f), 32
+> **Framework Mapping:** ISO 27001:2022 A.5.10, A.5.12; NIST CSF 2.0 PR.DS-01, PR.DS-02; PCI DSS v4.0.1 Req 9.4; DPDP Act 2023 Sec 8(5); GDPR Art 5(1)(f), 32
 
 ---
 

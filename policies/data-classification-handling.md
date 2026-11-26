@@ -12,7 +12,7 @@
 | **Next Review Due** | DD.MM.YY |
 | **Policy Owner** | Compliance Lead, FinNexus Solutions |
 | **Approved By** | Chief Information Security Officer (CISO) & Data Protection Officer (DPO), FinNexus Solutions |
-| **Framework Alignment** | ISO/IEC 27001:2022 (A.5.9, A.5.10, A.5.12, A.5.13, A.5.14); NIST CSF 2.0 (ID.AM-05, PR.DS-01, PR.DS-02, PR.DS-05); PCI DSS v4.0.1 (Req 3, 4, 9.4); DPDP Act 2023 (Sec 4, 6, 8); GDPR (Art 5, 9, 25, 32) |
+| **Framework Alignment** | ISO/IEC 27001:2022 (A.5.9, A.5.10, A.5.12, A.5.13, A.5.14); NIST CSF 2.0 (ID.AM-05, PR.DS-01, PR.DS-02); PCI DSS v4.0.1 (Req 3, 4, 9.4); DPDP Act 2023 (Sec 4, 6, 8); GDPR (Art 5, 9, 25, 32) |
 
 ---
 
@@ -96,7 +96,7 @@ All documents, data files, and records containing **Restricted** or **Confidenti
 - **Access:** Restricted to personnel with a role-based business need. External sharing requires written authorization from the relevant business unit head and, where personal data is involved, Legal and Compliance sign-off.
 - **Sharing with Third Parties:** Permitted only under a valid NDA, DPA, or MSA containing appropriate confidentiality and data protection obligations reviewed by Legal and Compliance.
 
-> **Framework Mapping:** ISO 27001:2022 A.5.14, A.8.10; NIST CSF PR.DS-01, PR.DS-05; PCI DSS v4.0.1 Req 9.4; GDPR Art 5, 32
+> **Framework Mapping:** ISO 27001:2022 A.5.14, A.8.10; NIST CSF 2.0 PR.DS-01, PR.DS-02; PCI DSS v4.0.1 Req 9.4; GDPR Art 5, 32
 
 ---
 
@@ -104,7 +104,7 @@ All documents, data files, and records containing **Restricted** or **Confidenti
 
 **Internal** data is for FinNexus Solutions personnel use only. It MUST NOT be published externally or shared with third parties unless reclassified as Public (DC-01) or shared under a confidentiality agreement. Internal data transmitted via email does not require encryption beyond standard corporate email security controls, but MUST NOT be sent from a FinNexus Solutions corporate account to a personal email account without IT authorization.
 
-> **Framework Mapping:** ISO 27001:2022 A.5.14; NIST CSF PR.DS-05
+> **Framework Mapping:** ISO 27001:2022 A.5.14; NIST CSF 2.0 PR.DS-02
 
 ---
 
@@ -137,7 +137,7 @@ When data reaches the end of its retention period, or when storage media is deco
 - **Physical documents (Restricted or Confidential):** MUST be cross-cut shredded using an onsite shredder or collected and destroyed by a contracted, certified secure destruction vendor. A certificate of destruction MUST be obtained and retained.
 - **Decommissioned hardware** (laptops, servers, storage drives) containing any Restricted or Confidential data MUST be cleared by IT before redeployment or disposal, with the disposal method and outcome recorded in the asset decommissioning log.
 
-> **Framework Mapping:** ISO 27001:2022 A.8.10; NIST CSF PR.DS-03; PCI DSS v4.0.1 Req 3.2, 9.4.6; DPDP Act 2023 Sec 8(7); GDPR Art 5(1)(e), 17
+> **Framework Mapping:** ISO 27001:2022 A.8.10; NIST CSF 2.0 ID.AM-08; PCI DSS v4.0.1 Req 3.2, 9.4.6; DPDP Act 2023 Sec 8(7); GDPR Art 5(1)(e), 17
 
 ---
 

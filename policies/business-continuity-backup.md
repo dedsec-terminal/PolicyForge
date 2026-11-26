@@ -114,7 +114,7 @@ FinNexus Solutions MUST maintain a comprehensive Disaster Recovery Plan (DRP) th
 
 To ensure the hybrid workforce can continue operations during a regional disruption or headquarters outage, IT MUST maintain redundant, load-balanced VPN gateways and secure remote access solutions. Critical personnel (e.g., IT, Security, and essential customer support) MUST be provided with company-issued laptops configured with failover access to secondary cloud environments.
 
-> **Framework Mapping:** ISO/IEC 27001:2022 A.5.30; NIST CSF 2.0 PR.AC-03
+> **Framework Mapping:** ISO/IEC 27001:2022 A.5.30; NIST CSF 2.0 PR.IR-03, PR.AA-05
 
 ---
 

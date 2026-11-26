@@ -12,7 +12,7 @@
 | **Next Review Due**    | DD.MM.YY                                                       |
 | **Policy Owner**       | IT Security Lead, FinNexus Solutions                             |
 | **Approved By**        | Chief Information Security Officer (CISO), FinNexus Solutions    |
-| **Framework Alignment**| ISO/IEC 27001:2022 (A.5.24, A.5.25, A.5.26, A.5.27, A.5.28); NIST CSF 2.0 (RS.MA-02, RS.AN-03, RS.MA-03, RS.CO-02, RS.IM-01); PCI DSS v4.0.1 (Req 12.10); DPDP Act 2023 / Rules 2025 (Sec 8); GDPR (Art 33, 34) |
+| **Framework Alignment**| ISO/IEC 27001:2022 (A.5.24, A.5.25, A.5.26, A.5.27, A.5.28); NIST CSF 2.0 (RS.MA-02, RS.AN-03, RS.MA-03, RS.CO-02, ID.IM-04); PCI DSS v4.0.1 (Req 12.10); DPDP Act 2023 / Rules 2025 (Sec 8); GDPR (Art 33, 34) |
 
 ---
 
@@ -112,7 +112,7 @@ Only authorized spokespersons (the CEO, CISO, or designated Public Relations lea
 
 A formal post-incident review (PIR) MUST be conducted for all SEV-1 and SEV-2 incidents. The IT Security Lead MUST convene the PIR within **5 business days** of incident closure. The PIR MUST document the root cause, a timeline of events, the effectiveness of the response, and specific, actionable lessons learned. The resulting PIR report MUST be distributed to the CISO, Engineering teams, and Legal and Compliance.
 
-> **Framework Mapping:** ISO 27001:2022 A.5.27; NIST CSF 2.0 RS.IM-01; PCI DSS v4.0.1 Req 12.10.6
+> **Framework Mapping:** ISO 27001:2022 A.5.27; NIST CSF 2.0 ID.IM-04; PCI DSS v4.0.1 Req 12.10.6
 
 ---
 
@@ -120,7 +120,7 @@ A formal post-incident review (PIR) MUST be conducted for all SEV-1 and SEV-2 in
 
 The IT Security team MUST conduct a tabletop exercise or simulation testing the Incident Response Plan at least **annually**. The exercise MUST include participation from IT Security, Engineering, Legal and Compliance, and Human Resources. Lessons learned from these exercises MUST be incorporated into updates of the Incident Response Plan and associated playbooks within **30 days** of the exercise conclusion.
 
-> **Framework Mapping:** ISO 27001:2022 A.5.25; NIST CSF 2.0 RS.CO-01; PCI DSS v4.0.1 Req 12.10.2
+> **Framework Mapping:** ISO 27001:2022 A.5.25; NIST CSF 2.0 ID.IM-04; PCI DSS v4.0.1 Req 12.10.2
 
 ---
 

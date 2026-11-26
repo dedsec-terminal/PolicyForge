@@ -87,7 +87,7 @@ All physical endpoints (laptops, mobile devices) issued by FinNexus Solutions MU
 
 The provisioning of all cloud infrastructure and virtualized assets MUST be performed using Infrastructure as Code (IaC) templates approved by the IT Security Lead. Engineering teams MUST NOT manually deploy unmanaged compute instances or storage buckets in production environments. All IaC templates MUST undergo static security analysis via the CI/CD pipeline prior to deployment to enforce baseline security configurations and tagging requirements.
 
-> **Framework Mapping:** ISO/IEC 27001:2022 A.8.8; NIST CSF 2.0 PR.IP-01; PCI DSS v4.0.1 Req 2.2
+> **Framework Mapping:** ISO/IEC 27001:2022 A.8.8; NIST CSF 2.0 PR.PS-01; PCI DSS v4.0.1 Req 2.2
 
 ---
 
@@ -111,7 +111,7 @@ All physical assets (e.g., laptops, hardware tokens) MUST be physically secured 
 
 Upon planned termination or transition of an employee or contractor, all assigned FinNexus Solutions physical assets MUST be returned to the IT department by the end of the final working day. For immediate or for-cause terminations, HR and IT MUST coordinate to retrieve physical assets and revoke logical access to software and infrastructure assets within **1 hour**. The IT department MUST log the receipt of all returned physical assets in the ITSM platform within **24 hours** of return.
 
-> **Framework Mapping:** ISO/IEC 27001:2022 A.5.11; NIST CSF 2.0 PR.IP-03; GDPR Art 32
+> **Framework Mapping:** ISO/IEC 27001:2022 A.5.11; NIST CSF 2.0 ID.AM-08; GDPR Art 32
 
 ---
 
@@ -119,7 +119,7 @@ Upon planned termination or transition of an employee or contractor, all assigne
 
 All physical and logical assets MUST be securely decommissioned at the end of their lifecycle to prevent data leakage. Physical endpoints and storage drives MUST be cryptographically wiped or physically destroyed in accordance with the Data Classification & Handling Policy (DC-08) prior to disposal or recycling. Cloud infrastructure assets MUST be decommissioned using automated teardown scripts that ensure the secure deletion of attached storage volumes and the revocation of associated IAM roles. A certificate of destruction MUST be retained for all physically destroyed storage media.
 
-> **Framework Mapping:** ISO/IEC 27001:2022 A.8.10; NIST CSF 2.0 PR.DS-03; PCI DSS v4.0.1 Req 9.4.6; DPDP Act 2023 Sec 8(7)
+> **Framework Mapping:** ISO/IEC 27001:2022 A.8.10; NIST CSF 2.0 ID.AM-08; PCI DSS v4.0.1 Req 9.4.6; DPDP Act 2023 Sec 8(7)
 
 ---
 
