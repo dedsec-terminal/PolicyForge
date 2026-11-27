@@ -7,6 +7,8 @@
 
 > This is a demonstration artefact, not legal advice or a complete compliance programme. Organisations should tailor the materials, control owners, risk assessments, and legal obligations to their own environment.
 
+![PolicyForge FinNexus Solutions security policy suite interface](assets/screenshots/policy-suite.webp)
+
 ## Start here
 
 - **[Browse the live policy suite](https://dedsec-terminal.github.io/PolicyForge/)** for the best reading experience.
